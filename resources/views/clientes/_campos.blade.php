@@ -1,0 +1,5 @@
+<div class="form-group"><label>Documento (opcional)</label><input name="documento" value="{{ old('documento', $cliente->documento ?? '') }}" pattern="\d{5,15}" title="Solo números"></div>
+    <div class="form-group"><label>Nombre</label><input name="nombre" value="{{ old('nombre', $cliente->nombre ?? '') }}" required minlength="3" maxlength="80"></div>
+    <div class="form-group"><label>Teléfono</label><input name="telefono" value="{{ old('telefono', $cliente->telefono ?? '') }}" pattern="\d{7,15}" title="Solo números"></div>
+    <div class="form-group"><label>Correo</label><input type="email" name="email" value="{{ old('email', $cliente->email ?? '') }}"></div>
+    <div class="form-group"><label>Dirección</label><input name="direccion" value="{{ old('direccion', $cliente->direccion ?? '') }}" maxlength="120"></div>

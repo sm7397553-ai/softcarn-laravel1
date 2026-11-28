@@ -1,0 +1,10 @@
+{
+  "name": "SoftCarn Móvil",
+  "short_name": "SoftCarn",
+  "start_url": "/m/",
+  "scope": "/m/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#9B1B1B",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

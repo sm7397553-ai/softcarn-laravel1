@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class CategoriaProducto extends Model
+{
+    protected $table = 'categoria_producto';
+    protected $primaryKey = 'id_categoria';
+    public $timestamps = false;
+    protected $fillable = ['nombre', 'dias_alerta_vencimiento'];
+
+    public function productos()
+    {
+        return $this->hasMany(Producto::class, 'id_categoria', 'id_categoria');
+    }
+}
