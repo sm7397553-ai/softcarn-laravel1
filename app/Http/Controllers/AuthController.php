@@ -57,7 +57,7 @@ class AuthController extends Controller
         Auth::login($u);
         $r->session()->regenerate();
 
-        return redirect()->route('dashboard')->with('ok', 'Cuenta creada. ¡Bienvenido!');
+        return redirect()->route('inicio')->with('ok', 'Cuenta creada. ¡Bienvenido!');
     }
 
     public function showForgot()

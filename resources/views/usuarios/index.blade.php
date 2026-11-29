@@ -6,7 +6,11 @@
     <div class="form-group"><label>Documento</label><input name="documento" required pattern="\d{6,12}" title="6 a 12 dígitos"></div>
     <div class="form-group"><label>Nombres</label><input name="nombres" required minlength="3" maxlength="80"></div>
     <div class="form-group"><label>Correo</label><input type="email" name="email" required></div>
-    <div class="form-group"><label>Contraseña</label><input type="password" name="password" required minlength="8"></div>
+    <div class="form-group">
+      <label>Contraseña</label><input type="password" name="password" required minlength="8">
+    </div> 
+    <button type="button" onclick="mostrarPassword()"> 
+    
     <div class="form-group"><label>Rol</label><select name="rol"><option value="cajero">Cajero</option><option value="administrador">Administrador</option></select></div>
     <div class="form-group"><label>&nbsp;</label><button class="btn btn-primary">Crear</button></div>
   </form></div>
